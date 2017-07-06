@@ -1,0 +1,1 @@
+Welcome to the StarLinux Wiki! This Wiki will be used mainly for documentation for the StarLinux Project and all other components dealing with StarLinux including [starinit](https://github.com/AwlsomeAlex/starinit)
