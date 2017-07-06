@@ -1,0 +1,1 @@
+![This is a GNU GPLv3 Project](https://www.gnu.org/graphics/gplv3-127x51.png)
