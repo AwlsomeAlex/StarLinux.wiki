@@ -23,5 +23,18 @@ StarLinux Protostar is when I'll fully start the programming machine I call my f
 - It will be distributed in the form of VHD (Virtual Hard Drive) or .IMG (Burnable Disk Image) with no way of installation. (A ArchLinux pseudo-installation guide will be available)
 
 ## StarLinux Brown Dwarf - About 3 months
+StarLinux Brown Dwarf will be the smallest amount of functionality **YET THE MOST IMPORTANT** as it will include System Upgrading to newer Linux Kernel and packages inside StarLinux **(EXCEPT GLIBC, THAT'LL BE A HUSK!)** along with StarLinux being Self-Installable, meaning you won't need the ArchLinux guide as you can do it from a live image. It will also include Disk Management Utilities and the GRUB Bootloader (Or maybe Syslinux). Features include:
+* Self-Updating (Core and System Applications through `SPM upgrade`)
+* Self-Installable (Disk Utilities included and will have special .ISO and `SPM build` parameter for building)
+* GRUB Bootloader or SYSLINUX Bootloader (A system needs a bootloader and this one will be built into StarLinux instead of borrowed from Host System)
+### Notes:
+- The kernel will remain the same as Brown Dwarf **EXCEPT** for features needed for Bootloader Functionality.
+- The version releases will come as needed until Self-Updating is integrated, then it will become a release schedule.
+- It will be distributed in the form of VHD or .IMG **UNTIL** Self-Installable is integrated, then it will be released as an .ISO but at a lesser rate than experimental .IMGs or VHDs.
+## StarLinux Ceres - About 6 Months
 
-## StarLinux
+## StarLinux Alpha Centauri
+
+## StarLinux Supernova
+
+## StarLinux Neutron 
